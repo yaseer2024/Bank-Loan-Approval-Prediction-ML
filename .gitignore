@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset files
+data/raw/
+
+# Generated predictions
+data/processed/
+
+# Keep model artifacts if reasonably small
+# Ignore only if the model becomes too large
